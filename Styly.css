@@ -1,0 +1,31 @@
+h1{
+    color: rgb(153, 107, 32);
+    background-color: beige;
+    border: 2px solid black;
+}
+h1:hover{
+    color:red;  
+    background-color: rgb(173, 179, 216);
+}
+p{
+text-align: justify;
+
+}
+.cevene{
+    color: red;
+}
+article{
+    /*height: ;*/
+    width: 70%;
+    background-color: aqua;
+    margin: 10px auto; 
+    padding: 20px;
+    border-radius: 50px;
+    border: 35px solid blue;
+}
+a{
+    color: purple;
+    background-color: rgb(214, 37, 205);
+    text-decoration: none;
+    font-weight: bold;
+}
